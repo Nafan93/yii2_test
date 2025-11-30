@@ -1,0 +1,52 @@
+# phpstorm project files
+.idea
+
+# dotenv file with secrets
+.env
+
+# netbeans project files
+nbproject
+
+# zend studio for eclipse project files
+.buildpath
+.project
+.settings
+
+# windows thumbnail cache
+Thumbs.db
+
+# composer vendor dir
+/vendor
+
+# composer itself is not needed
+composer.phar
+
+# Mac DS_Store Files
+.DS_Store
+
+# phpunit itself is not needed
+phpunit.phar
+# local phpunit config
+/phpunit.xml
+
+tests/_output/*
+tests/_support/_generated
+
+#vagrant folder
+/.vagrant
+
+# runtime and cache
+/runtime/
+
+# web generated assets
+/web/assets/
+
+# node modules
+/node_modules/
+
+# local env files
+.env.local
+.env.*.local
+
+# phpunit cache
+/.phpunit.result.cache
